@@ -1,0 +1,76 @@
+:root {
+  --raiz-bg: #4F8356;
+  --raiz-mint: #88E87E;
+  --raiz-sage: #9ED99A;
+  --raiz-btn: #368841;
+  --raiz-btn-hover: #2B6E34;
+  --raiz-dark: #111311;
+  --raiz-border: #111111;
+}
+
+body {
+  background-color: var(--raiz-bg);
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #111111;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.raiz-card {
+  border: 1.5px solid var(--raiz-border);
+  border-radius: 16px;
+  box-shadow: 0 4px 0 rgba(17, 17, 17, 0.14);
+}
+
+.raiz-pill-btn {
+  background-color: var(--raiz-btn);
+  border: 1.5px solid var(--raiz-border);
+  border-radius: 9999px;
+  color: #0D170E;
+  font-weight: 700;
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 2px 0 rgba(17, 17, 17, 0.25);
+}
+
+.raiz-pill-btn:hover {
+  background-color: var(--raiz-btn-hover);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.raiz-pill-btn:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.carbon-progress-fill {
+  background: linear-gradient(90deg, #27B837 0%, #7BE07E 65%, rgba(255, 255, 255, 0) 100%);
+}
+
+body.high-contrast {
+  background-color: #1D3821;
+}
+
+body.high-contrast .raiz-card {
+  border-width: 2.5px;
+}
+
+body.large-text {
+  font-size: 1.08rem;
+}
+
+.donut-slice {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  transform-origin: 150px 150px;
+  cursor: pointer;
+}
+
+.donut-slice:hover {
+  opacity: 0.9;
+  transform: scale(1.025);
+}
+
+.modal-backdrop {
+  background-color: rgba(17, 25, 18, 0.65);
+  backdrop-filter: blur(2px);
+}
